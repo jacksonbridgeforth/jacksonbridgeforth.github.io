@@ -1,0 +1,13 @@
+HOW TO EDIT YOUR PORTFOLIO
+
+1. Unzip the folder first. Do not edit inside the zip.
+2. In Visual Studio Code: File > Open Folder, then choose "Jackson portfolio".
+3. Open index.html. Each project starts with a line that says SECTION.
+4. Change only the words between > and <. Press Ctrl+S (Cmd+S on Mac) to save.
+5. Double-click index.html in the folder to view it. Refresh after each save.
+
+Photo captions: edit the <figcaption> line only.
+Swap a photo: put the new one in the img folder and change the name in src="img/...".
+Then delete width="..." and height="..." on that line.
+Colors and sizes: style.css.
+Keep index.html, style.css, script.js and img together. Send the whole folder (zipped) to share it.
